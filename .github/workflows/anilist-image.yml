@@ -71,4 +71,5 @@ jobs:
         run: gh api --method PATCH "/user/packages/container/bookorbit" -f visibility=public
 
       - name: Report digest
-        run: echo "Image digest: ${{ steps.build.outputs.digest }}"
+        run: |
+          echo "Image digest: ${{ steps.build.outputs.digest }}"
