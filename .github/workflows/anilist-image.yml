@@ -65,11 +65,6 @@ jobs:
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
-      - name: Make the package public
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh api --method PATCH "/user/packages/container/bookorbit" -f visibility=public
-
       - name: Report digest
         run: |
           echo "Image digest: ${{ steps.build.outputs.digest }}"
