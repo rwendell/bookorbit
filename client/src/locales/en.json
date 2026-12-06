@@ -2419,11 +2419,13 @@
       },
       "noPermission": "You do not have permission to use any integrations.",
       "tabs": {
+        "anilist": "AniList",
         "hardcover": "Hardcover",
         "readwise": "Readwise",
         "storygraph": "StoryGraph"
       },
       "providerSubtitles": {
+        "anilist": "Sync your manga reading progress and status to AniList.",
         "readwise": "Send your highlights to Readwise automatically.",
         "storygraph": "Sync your reading progress and status to The StoryGraph."
       }
@@ -5173,6 +5175,7 @@
         "koreader": "Progress sync and document matching.",
         "opds": "Catalog feeds for third-party reading apps.",
         "email": "SMTP delivery and send-to-device addresses.",
+        "anilist": "Sync manga reading progress and status with AniList.",
         "hardcover": "Sync reading status and reviews with Hardcover.",
         "users": "Accounts, roles, permissions, and invitations.",
         "accountActivity": "Per-user reading and session activity.",
@@ -5225,6 +5228,7 @@
         "koreader": "Sync progress, reading activity and highlights with KOReader, get the sync URL and plugin, and manage the devices that connect.",
         "opds": "Turn on the OPDS catalog and create accounts so third-party reading apps can browse and download your books.",
         "email": "Manage the addresses books are sent to, such as Kindle inboxes, star the default one, and group recipients to send to several at once.",
+        "anilist": "Connect your AniList account and choose when manga reading status, progress and ratings sync.",
         "hardcover": "Connect your Hardcover account and choose when reading status, progress and ratings sync, and how synced books appear there.",
         "readwise": "Connect your Readwise account to send your highlights there automatically.",
         "storygraph": "Connect your StoryGraph account using your browser session cookies to sync reading progress and status.",
@@ -5623,6 +5627,7 @@
         "kobo_sync": "Kobo sync",
         "koreader_sync": "KOReader sync",
         "hardcover_sync": "Hardcover sync",
+        "anilist_sync": "AniList sync",
         "readwise_sync": "Readwise sync",
         "storygraph_sync": "StoryGraph sync",
         "opds_access": "OPDS access",

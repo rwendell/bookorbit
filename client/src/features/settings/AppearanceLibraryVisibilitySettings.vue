@@ -33,6 +33,7 @@ const sortedLibraries = computed(() => [...libraries.value].sort((a, b) => a.nam
 const syncServices = computed(() =>
   [
     { id: 'hardcover', routeName: 'settings-hardcover', label: t('settings.integrations.tabs.hardcover'), permission: Permission.HardcoverSync },
+    { id: 'anilist', routeName: 'settings-anilist', label: t('settings.integrations.tabs.anilist'), permission: Permission.AnilistSync },
     { id: 'storygraph', routeName: 'settings-storygraph', label: t('settings.integrations.tabs.storygraph'), permission: Permission.StorygraphSync },
   ].filter((service) => hasPermission(service.permission)),
 )

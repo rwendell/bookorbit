@@ -91,6 +91,7 @@ export * from "./annotation-import";
 export * from "./book-journal";
 export * from "./notebook";
 export * from "./hardcover";
+export * from "./anilist";
 export * from "./readwise";
 export * from "./read-aloud";
 export * from "./storygraph";

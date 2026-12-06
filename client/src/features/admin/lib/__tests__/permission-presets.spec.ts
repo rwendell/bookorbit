@@ -33,6 +33,7 @@ describe('permission-presets', () => {
       Permission.KoboSync,
       Permission.KoreaderSync,
       Permission.HardcoverSync,
+      Permission.AnilistSync,
       Permission.ReadwiseSync,
       Permission.StorygraphSync,
       Permission.OpdsAccess,

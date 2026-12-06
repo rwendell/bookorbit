@@ -41,6 +41,7 @@ export * from './fonts';
 export * from './koreader';
 export * from './achievements';
 export * from './hardcover';
+export * from './anilist';
 export * from './readwise';
 export * from './read-aloud';
 export * from './storygraph';

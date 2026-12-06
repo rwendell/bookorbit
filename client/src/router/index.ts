@@ -108,6 +108,7 @@ const SYSTEM_ROUTES: Record<SystemTab, string> = {
 
 const INTEGRATION_ROUTES: Record<IntegrationTab, string> = {
   hardcover: 'settings-hardcover',
+  anilist: 'settings-anilist',
   readwise: 'settings-readwise',
   storygraph: 'settings-storygraph',
 }
@@ -422,6 +423,13 @@ export const routes: RouteRecordRaw[] = [
             component: () => import('@/features/hardcover/components/HardcoverSettings.vue'),
             props: { embedded: true },
             meta: { maxWidth: 'max-w-3xl', title: () => t('settings.integrations.tabs.hardcover') },
+          },
+          {
+            path: 'anilist',
+            name: 'settings-anilist',
+            component: () => import('@/features/anilist/components/AnilistSettings.vue'),
+            props: { embedded: true },
+            meta: { maxWidth: 'max-w-3xl', title: () => t('settings.integrations.tabs.anilist') },
           },
           {
             path: 'readwise',

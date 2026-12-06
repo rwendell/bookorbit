@@ -36,7 +36,7 @@ export const PERMISSION_GROUPS: PermissionGroup[] = [
   },
   {
     id: 'readingIntegrations',
-    use: [Permission.HardcoverSync, Permission.ReadwiseSync, Permission.StorygraphSync],
+    use: [Permission.HardcoverSync, Permission.AnilistSync, Permission.ReadwiseSync, Permission.StorygraphSync],
     manage: [],
   },
   {
@@ -89,6 +89,7 @@ const STANDARD_PRESET: Permission[] = [
   Permission.KoboSync,
   Permission.KoreaderSync,
   Permission.HardcoverSync,
+  Permission.AnilistSync,
   Permission.ReadwiseSync,
   Permission.StorygraphSync,
   Permission.OpdsAccess,

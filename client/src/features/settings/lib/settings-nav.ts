@@ -452,6 +452,15 @@ export const SETTINGS_NAV: readonly SettingsNavGroup[] = [
         isVisible: anyPermission(Permission.HardcoverSync),
       },
       {
+        id: 'anilist',
+        routeName: 'settings-anilist',
+        labelKey: 'settings.integrations.tabs.anilist',
+        descriptionKey: 'settings.nav.descriptions.anilist',
+        icon: Sparkles,
+        keywords: 'anilist manga integration progress chapters volumes',
+        isVisible: anyPermission(Permission.AnilistSync),
+      },
+      {
         id: 'readwise',
         routeName: 'settings-readwise',
         labelKey: 'settings.integrations.tabs.readwise',
